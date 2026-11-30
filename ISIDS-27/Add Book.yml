@@ -6,6 +6,14 @@ info:
 http:
   method: POST
   url: http://localhost:3001/books/add
+  headers:
+    - name: Authorization
+      value: bearer oooooooo
+  params:
+    - name: token
+      value: dddd
+      type: query
+      disabled: true
   body:
     type: json
     data: |-

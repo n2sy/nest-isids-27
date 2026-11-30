@@ -11,4 +11,9 @@ export class AuthController {
         let result = await this.authService.signUp(credentials);
         return result
     }
+    @Post('signin')
+    async seConnecter(@Body() credentials: any) {
+        let result = await this.authService.signin(credentials);
+        return result
+    }
 }
