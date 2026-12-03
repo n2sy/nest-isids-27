@@ -1,7 +1,7 @@
 info:
   name: Get All Authors
   type: http
-  seq: 21
+  seq: 20
 
 http:
   method: GET

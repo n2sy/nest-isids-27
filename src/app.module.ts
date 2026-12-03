@@ -6,18 +6,22 @@ import { TypeOrmModule } from '@nestjs/typeorm';
 import { AuthModule } from './auth/auth.module.js';
 
 @Module({
-    imports: [TasksModule, BooksModule, TypeOrmModule.forRoot(
-        {
-            type: "mysql",
-            host: "localhost",
-            port: 3306,
-            username: "root",
-            password: "root",
-            database: "isids27",
-            autoLoadEntities: true,
-            synchronize: true
-        }
-    ), AuthModule],
-    controllers: [AppController],
+  imports: [
+    TasksModule,
+    BooksModule,
+    TypeOrmModule.forRoot({
+      type: 'mysql',
+      host: 'localhost',
+      port: 3306,
+      username: 'root',
+      password: 'root',
+      database: 'isids27',
+      autoLoadEntities: true,
+      //entities : [],
+      synchronize: true,
+    }),
+    AuthModule,
+  ],
+  controllers: [AppController],
 })
-export class AppModule { }
+export class AppModule {}

@@ -1,16 +1,16 @@
 info:
   name: Sign In
   type: http
-  seq: 25
+  seq: 24
 
 http:
   method: POST
-  url: http://localhost:3000/auth/signin
+  url: http://localhost:3001/auth/signin
   body:
     type: json
     data: |-
       {
-        "identifiant": "sami",
+        "identifiant": "Rghidi",
         "password" : "azerty"
       }
   auth: inherit

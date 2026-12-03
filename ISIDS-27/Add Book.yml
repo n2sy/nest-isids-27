@@ -1,7 +1,7 @@
 info:
   name: Add Book
   type: http
-  seq: 9
+  seq: 8
 
 http:
   method: POST
@@ -23,7 +23,9 @@ http:
         "year" : 2021,
         "image" : "url 2"
       }
-  auth: inherit
+  auth:
+    type: bearer
+    token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzk2MTI5MjI2LCJleHAiOjE3OTY3MzQwMjZ9.GEkhpf5FzQsz4Ra3_sxnLImqCoN_9ualQLygSlQJyrA
 
 settings:
   encodeUrl: true

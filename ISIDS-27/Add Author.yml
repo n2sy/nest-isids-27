@@ -1,11 +1,14 @@
 info:
   name: Add Author
   type: http
-  seq: 23
+  seq: 22
 
 http:
   method: POST
   url: http://localhost:3000/author/add
+  headers:
+    - name: Authorization
+      value: "bearer "
   body:
     type: json
     data: |-
